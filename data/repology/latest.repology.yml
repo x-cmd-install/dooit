@@ -178,6 +178,19 @@
     - kraanzu@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: dooit
+  visiblename: dooit
+  version: 3.3.4
+  origversion: null
+  status: newest
+  summary: TUI todo manager
+  maintainers:
+    - khaneliman12@gmail.com
+    - dev@wesleyjrz.com
+    - kraanzu@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: dooit
   visiblename: dooit
