@@ -38,22 +38,22 @@ Total: **5,195** lines of code across **126** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,984 · **Forks**: 142 · **Open issues**: 176 · **Contributors**: 18
+- **Stars**: 2,984 · **Forks**: 142 · **Open issues**: 177 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 55 · **Open PRs**: 2 · **Closed issues**: 151 · **Open issues**: 25 · **Commits**: 2334
+- **Releases**: 23 · **Merged PRs**: 55 · **Open PRs**: 2 · **Closed issues**: 151 · **Open issues**: 26 · **Commits**: 2334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 360d | 2025-12-29 | 0 | 2 | 1 | 3 | 3 | 0 |
-| last720d | 2025-01-03 | 6 | 10 | 2 | 11 | 8 | 42 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 1 | 0 | 2 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 1 | 1 | 2 | 0 |
+| 360d | 2025-12-30 | 0 | 2 | 1 | 3 | 4 | 0 |
+| last720d | 2025-01-04 | 6 | 10 | 2 | 11 | 9 | 42 |
 
 ## Release assets
 
@@ -62,6 +62,16 @@ Total: **5,195** lines of code across **126** files in the top 5 languages.
 | [linux-dooit](https://github.com/dooit-org/dooit/releases/download/v3.3.4/linux-dooit) | 31.7 MiB | `other` |
 | [macos-dooit](https://github.com/dooit-org/dooit/releases/download/v3.3.4/macos-dooit) | 16.9 MiB | `native/darwin/x64` |
 | [windows-dooit.exe](https://github.com/dooit-org/dooit/releases/download/v3.3.4/windows-dooit.exe) | 17.9 MiB | `native/win/x64` |
+
+## Distribution status
+
+Reported by **20** distros on [repology.org](https://repology.org/project/dooit). **13** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.3.4` | ✅ latest |
+| Nix unstable | `3.3.4` | ✅ latest |
+| Alpine edge | `3.3.4` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +82,4 @@ Install metadata for dooit lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:13:19Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:14:26Z._
