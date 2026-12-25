@@ -1,3 +1,16 @@
+- repo: aur
+  srcname: dooit
+  binname: dooit
+  visiblename: dooit
+  version: 3.3.4
+  origversion: 3.3.4-2
+  status: newest
+  summary: A TUI Todo Manager
+  maintainers:
+    - kraanzu@aur
+    - jaxvanyang@aur
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: dooit
@@ -22,19 +35,6 @@
   summary: Precompiled Python bytecode for dooit
   maintainers:
     - folliekazetani@protonmail.com
-  licenses:
-    - MIT
-- repo: aur
-  srcname: dooit
-  binname: dooit
-  visiblename: dooit
-  version: 3.3.4
-  origversion: 3.3.4-2
-  status: newest
-  summary: A TUI Todo Manager
-  maintainers:
-    - kraanzu@aur
-    - jaxvanyang@aur
   licenses:
     - MIT
 - repo: aur
@@ -202,5 +202,42 @@
     - khaneliman12@gmail.com
     - dev@wesleyjrz.com
     - kraanzu@gmail.com
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: dooit
+  binname: dooit
+  visiblename: dooit
+  version: 3.3.4
+  origversion: 3.3.4-2
+  status: newest
+  summary: A TUI Todo Manager
+  maintainers:
+    - kraanzu@aur
+    - jaxvanyang@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: dooit-bin
+  binname: dooit-bin
+  visiblename: dooit-bin
+  version: 3.3.4
+  origversion: 3.3.4-1
+  status: newest
+  summary: A todo manager that you didn't ask for, but needed!
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: dooit-git
+  binname: dooit-git
+  visiblename: dooit-git
+  version: 3.1.0.r2.g8a92524
+  origversion: 3.1.0.r2.g8a92524-1
+  status: rolling
+  summary: A todo manager that you didn't ask for, but needed!
+  maintainers:
+    - kraanzu@aur
   licenses:
     - MIT
