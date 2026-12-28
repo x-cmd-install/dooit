@@ -48,12 +48,12 @@ Total: **5,195** lines of code across **126** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 2 | 0 | 2 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last180d | 2026-06-30 | 0 | 0 | 2 | 1 | 2 | 0 |
-| 360d | 2026-01-01 | 0 | 2 | 2 | 3 | 4 | 0 |
-| last720d | 2025-01-06 | 6 | 10 | 3 | 11 | 9 | 42 |
+| 30d | 2026-11-28 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 2 | 0 | 2 | 0 |
+| 90d | 2026-09-29 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last180d | 2026-07-01 | 0 | 0 | 2 | 1 | 2 | 0 |
+| 360d | 2026-01-02 | 0 | 2 | 2 | 3 | 4 | 0 |
+| last720d | 2025-01-07 | 6 | 10 | 3 | 11 | 9 | 42 |
 
 ## Release assets
 
@@ -62,16 +62,6 @@ Total: **5,195** lines of code across **126** files in the top 5 languages.
 | [linux-dooit](https://github.com/dooit-org/dooit/releases/download/v3.3.4/linux-dooit) | 31.7 MiB | `other` |
 | [macos-dooit](https://github.com/dooit-org/dooit/releases/download/v3.3.4/macos-dooit) | 16.9 MiB | `native/darwin/x64` |
 | [windows-dooit.exe](https://github.com/dooit-org/dooit/releases/download/v3.3.4/windows-dooit.exe) | 17.9 MiB | `native/win/x64` |
-
-## Distribution status
-
-Reported by **20** distros on [repology.org](https://repology.org/project/dooit). **13** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.3.4` | ✅ latest |
-| Nix unstable | `3.3.4` | ✅ latest |
-| Alpine edge | `3.3.4` | ✅ latest |
 
 ## Improve this data
 
@@ -82,4 +72,4 @@ Install metadata for dooit lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:30:02Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:20:29Z._
